@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light;
+  font: 14px/1.45 system-ui, sans-serif;
+  color: #17201c;
+  background: #f5f7f5;
+}
+body { margin: 0; }
+body.popup { width: 430px; max-height: 580px; overflow: auto; }
+main { margin: 0 auto; max-width: 700px; padding: 18px; }
+h1 { margin: 0 0 10px; font-size: 21px; line-height: 1.2; }
+h2 { margin: 0 0 8px; font-size: 16px; }
+h3 { margin: 10px 0 5px; font-size: 14px; }
+p { margin: 7px 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 7px; margin: 8px 0; }
+button, .link-button {
+  background: #fff;
+  border: 1px solid #aeb9b1;
+  border-radius: 6px;
+  color: inherit;
+  font: inherit;
+  padding: 6px 9px;
+}
+button:enabled, summary { cursor: pointer; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 2px solid #14654d;
+  outline-offset: 2px;
+}
+button.primary:enabled { background: #14654d; border-color: #14654d; color: #fff; }
+button:disabled { color: #66746a; }
+section, details {
+  margin: 12px 0;
+  padding: 9px 11px;
+  border: 1px solid #c1cbc4;
+  border-radius: 6px;
+  background: #fff;
+}
+label { display: block; margin: 10px 0; }
+input:not([type=checkbox]), select, textarea {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 3px 0 0;
+  padding: 6px 8px;
+  border-radius: 5px;
+  border: 1px solid #aeb9b1;
+  font: inherit;
+}
+label span { color: #47574d; }
+.seller-row { display: grid; grid-template-columns: 90px 1fr 1fr auto; align-items: end; gap: 8px; }
+.seller-row label { margin: 2px 0 6px; }
+.seller-row button { margin-bottom: 6px; }
+pre { font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; }
+#notice { color: #104c36; }
+#notice.error { color: #892828; }
+img { display: block; max-width: 100%; margin: 8px auto; }
+
+[hidden] { display: none !important; }
+body.popup { width: 390px; }
+.popup button[data-action="run"] { width: 100%; padding: 12px; font-weight: 650; }
+#telegram-status { font-weight: 600; }
+#counts, #times { color: #47574d; font-size: 13px; }
+summary { font-weight: 600; }
+
+.order-headline { font-size: 19px; line-height: 1.4; font-weight: 750; }
+
+.build-version { font-size: 11px; font-weight: normal; opacity: .8; }

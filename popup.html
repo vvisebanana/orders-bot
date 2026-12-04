@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заказы Авито → Telegram</title><link rel="stylesheet" href="style.css"><script type="module" src="popup.js"></script></head>
+<body class="popup"><main>
+<h1>📦 Заказовичок <small id="build-version" class="build-version"></small></h1>
+<p id="telegram-status"></p>
+<p id="seller"></p><p id="seller-problem" class="muted"></p><p id="times"></p><p id="counts"></p>
+<div class="actions">
+<button type="button" class="primary" data-action="run">Проверить и отправить заказы</button>
+</div>
+<div class="actions">
+<button type="button" data-action="enable">Включить автоматизацию</button>
+<button type="button" data-action="pause" hidden>Приостановить</button>
+<button type="button" data-action="settings">Настройки</button>
+</div>
+<p role="status" id="notice"></p>
+<details id="setup"><summary>Первоначальная настройка и проверка</summary><p>Имя продавца достаточно разметить один раз. Поля заказов распознаются автоматически. Проверь все заказы перед включением автоматики.</p><div class="actions"><button type="button" data-action="accountGuide">Разметить имя продавца</button><button type="button" data-action="guide">Резервная разметка полей</button><button type="button" data-action="previewCurrent">Предпросмотр этой карточки</button><button type="button" data-action="preview">Предпросмотр всех заказов</button></div></details>
+<details id="preview" hidden><summary>Предпросмотр заказов</summary><div id="preview-list"></div></details>
+<details id="history"><summary>История заказов</summary><div class="actions"><button type="button" data-action="resetPublished">Сбросить отправленные заказы</button></div><p class="muted">Только текущие активные заказы продавца. Для повторной отправки и проверки автоматики.</p><div id="record-list"></div></details>
+<details><summary>Диагностика</summary><p>Открой список «Ожидают отправки» или карточку заказа на Авито.</p>
+<div class="actions"><button type="button" data-action="scan">Скачать схему страницы</button><button type="button" data-action="crop">Снимок области штрихкода</button></div>
+<div id="diagnostic"></div></details>
+</main></body></html>

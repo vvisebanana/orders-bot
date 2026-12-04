@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Заказовичок · Авито → Telegram",
+  "description": "Собирает заказы продавца, ожидающие отправки, и передаёт их в рабочую группу Telegram.",
+  "version": "0.1.11",
+  "permissions": ["alarms", "storage", "scripting", "activeTab"],
+  "host_permissions": ["https://www.avito.ru/*", "https://api.telegram.org/*"],
+  "optional_host_permissions": ["https://*/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html" },
+  "options_ui": { "page": "options.html", "open_in_tab": true }
+}

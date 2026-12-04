@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Настройки · Заказовичок</title><link rel="stylesheet" href="style.css"><script type="module" src="options.js"></script></head>
+<body><main>
+<h1>Настройки Заказовичка</h1>
+<form id="settings">
+<section>
+<h2>Продавец в этом браузере</h2>
+<p>Продавец определяется автоматически по имени в открытом профиле Авито. Укажи точные имена аккаунтов в списке ниже; выбери поле имени на странице через расширение.</p><select id="selected" hidden aria-hidden="true"></select>
+<details><summary>Управление продавцами</summary><div id="sellers"></div>
+<button type="button" id="add">Добавить продавца</button></details>
+<label>Частота проверок<select id="interval">
+<option value="1">1 минута</option><option value="3">3 минуты</option><option value="5">5 минут</option><option value="10">10 минут</option><option value="15">15 минут</option><option value="30">30 минут</option>
+</select></label>
+</section>
+<section>
+<h2>Рабочая группа Telegram</h2>
+<label>Токен бота<input id="token" autocomplete="off" type="password"></label>
+<p>Группа и тема уже подставлены. Проверь их тестом после сохранения.</p>
+<label>Chat ID<input id="chat" placeholder="-100…" autocomplete="off" inputmode="text"></label>
+<label>Message Thread ID <span>(если используется конкретная тема)</span><input id="thread" inputmode="numeric"></label>
+<details><summary>Изменить / найти получателя</summary><button type="button" id="discover">Найти группу и тему по команде</button>
+<div id="routes"></div></details>
+<button type="button" id="telegram">Отправить тестовое сообщение</button>
+</section>
+<details>
+<summary>Расширенные настройки Авито и шаблона</summary>
+<label>Шаблон сообщения <span>(размер и количество в начале и номер отправления в конце добавляются автоматически)</span><textarea id="template" rows="11"></textarea></label>
+<label>CSS-селекторы в JSON<textarea id="selectors" rows="9" spellcheck="false"></textarea></label>
+<label>Дополнительный домен оригиналов <span>(только после проверки)</span><input id="asset" placeholder="https://…" autocomplete="off"></label>
+<p>Если оригинального кода нет, штрихкод Code 128 создаётся из номера для любой ТК. Для ещё не сверенных форматов в сообщении будет предупреждение.</p>
+<p>Оригинальный код имеет приоритет. Сохраняй только проверенные селекторы. Сохранение настроек приостанавливает автоматизацию.</p>
+</details>
+<div class="actions"><button class="primary" type="submit">Сохранить настройки</button>
+<button type="button" id="export">Экспорт без токена</button>
+<button type="button" id="import">Импорт</button><input id="file" type="file" accept=".json,application/json" hidden></div>
+<p role="status" id="notice"></p>
+</form>
+</main></body></html>
